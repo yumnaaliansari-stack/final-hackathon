@@ -1,0 +1,30 @@
+.bg{
+    background-image: linear-gradient(to right, #FFEFBA, #FFFFFF);
+}
+
+.nav-btn{
+    background-image: linear-gradient(to left, #FFA751,#FFE259);
+}
+
+.text-weight{
+  
+font-weight: 500 !important;
+font-style: Medium !important;
+font-size: 52px !important;
+line-height: 100% !important;
+letter-spacing: 0% !important;
+
+}
+
+.para{
+font-weight: 400 !important;
+font-size: 20px !important;
+line-height: 28px !important;
+letter-spacing: 0% !important;
+
+}
+
+.hero-btn{
+     background-image: linear-gradient(to left,#FF4E50,#F9D423);
+
+}
